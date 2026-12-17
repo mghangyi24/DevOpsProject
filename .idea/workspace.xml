@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b71457b4-4e39-474c-a37c-ec4173c97f2b" name="Changes" comment="new Develop" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ChangesViewManager" show_ignored="true">
+    <option name="groupingKeys">
+      <option value="module" />
+      <option value="repository" />
+    </option>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Dockerfile" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="Develop" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;mghangyi24&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/mghangyi24/DevOpsProject.git&quot;,
+    &quot;accountId&quot;: &quot;1d4e1ce1-4ca1-4589-acc9-69498dabeb3d&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.2821471948455176E-20" />
+      <entry key="MS500" value="1.0509633646715135E-4" />
+      <entry key="S2" value="0.10125043420400574" />
+      <entry key="S5" value="0.40009097756303025" />
+      <entry key="S10" value="0.6325274520232543" />
+      <entry key="S30" value="0.8584067545137711" />
+      <entry key="S60" value="0.9265024371035016" />
+      <entry key="M2" value="0.9628914084451737" />
+      <entry key="M5" value="1.2503208604670923" />
+      <entry key="M10" value="3.766850986953178" />
+      <entry key="M15" value="7.519749880230054" />
+      <entry key="M30" value="17.502219572648755" />
+      <entry key="H1" value="28.189620563664175" />
+      <entry key="H2" value="36.24566206307481" />
+      <entry key="H4" value="41.23094746998799" />
+      <entry key="D1" value="45.978658780713026" />
+      <entry key="W1" value="46.8525524482194" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0000000014072918" />
+      <entry key="M2" value="1.00009791985792" />
+      <entry key="M5" value="1.0900272440008096" />
+      <entry key="M10" value="1.9269365207230864" />
+      <entry key="M15" value="3.0607506651861405" />
+      <entry key="M30" value="5.682265199044356" />
+      <entry key="H1" value="8.140509982718513" />
+      <entry key="H2" value="9.850325806489932" />
+      <entry key="H4" value="10.863218981086307" />
+      <entry key="D1" value="11.801263910881103" />
+      <entry key="W1" value="11.971372730578988" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="3.679833458528931E-5" />
+      <entry key="MS500" value="0.12976932146214618" />
+      <entry key="S2" value="0.6373821569285824" />
+      <entry key="S5" value="1.0833160153786372" />
+      <entry key="S10" value="1.4206429557893416" />
+      <entry key="S30" value="1.7694990849939745" />
+      <entry key="S60" value="1.879207557140448" />
+      <entry key="M2" value="1.9385811833838147" />
+      <entry key="M5" value="2.3298759879741575" />
+      <entry key="M10" value="5.685332203216701" />
+      <entry key="M15" value="10.57116682417594" />
+      <entry key="M30" value="23.17439039712528" />
+      <entry key="H1" value="36.32200377490378" />
+      <entry key="H2" value="46.09073379955443" />
+      <entry key="H4" value="52.091166696304036" />
+      <entry key="D1" value="57.77936317298656" />
+      <entry key="W1" value="58.82384367610837" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3NDqwNBRS83lwO9rVUNbQtGnVJe" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.Docker Image.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.Dockerfile.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.db/Dockerfile.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/User/Projects/DevOpsProject/db&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/User/Projects/DevOpsProject/src/main/java/com/napier/sem/Main.java&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\User\Projects\DevOpsProject\db" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Docker.Docker Image">
+    <configuration name="Docker Image" type="docker-deploy" factoryName="docker-image" temporary="true" server-name="Docker">
+      <deployment type="docker-image">
+        <settings>
+          <option name="imageTag" value="sha256:be62efe6f7e3d43c3911ef6a6e5d763ef97b46f6c6fc6b19793f1a7657e9c91a" />
+          <option name="containerName" value="testmysql" />
+          <option name="portBindings">
+            <list>
+              <DockerPortBindingImpl>
+                <option name="containerPort" value="33060" />
+                <option name="hostPort" value="3306" />
+              </DockerPortBindingImpl>
+            </list>
+          </option>
+        </settings>
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <configuration name="Dockerfile" type="docker-deploy" factoryName="dockerfile" temporary="true" server-name="Docker">
+      <deployment type="dockerfile">
+        <settings>
+          <option name="sourceFilePath" value="Dockerfile" />
+        </settings>
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="docker-deploy" factoryName="docker-image" temporary="true">
+      <deployment type="docker-image">
+        <settings />
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="docker-deploy" factoryName="dockerfile" temporary="true">
+      <deployment type="dockerfile">
+        <settings />
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <configuration name="db/Dockerfile" type="docker-deploy" factoryName="dockerfile" temporary="true" server-name="Docker">
+      <deployment type="dockerfile">
+        <settings>
+          <option name="buildOnly" value="true" />
+          <option name="sourceFilePath" value="db/Dockerfile" />
+        </settings>
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Docker.Docker Image" />
+        <item itemvalue="Docker.db/Dockerfile" />
+        <item itemvalue="Docker.Dockerfile" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b71457b4-4e39-474c-a37c-ec4173c97f2b" name="Changes" comment="" />
+      <created>1796792226830</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796792226830</updated>
+    </task>
+    <task id="LOCAL-00001" summary="add cny">
+      <option name="closed" value="true" />
+      <created>1796793570106</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796793570107</updated>
+    </task>
+    <task id="LOCAL-00002" summary="upload main">
+      <option name="closed" value="true" />
+      <created>1796794004476</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796794004476</updated>
+    </task>
+    <task id="LOCAL-00003" summary="upload main">
+      <option name="closed" value="true" />
+      <created>1796794298002</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796794298002</updated>
+    </task>
+    <task id="LOCAL-00004" summary="new Develop">
+      <option name="closed" value="true" />
+      <created>1797393553948</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1797393553948</updated>
+    </task>
+    <task id="LOCAL-00005" summary="new Develop">
+      <option name="closed" value="true" />
+      <created>1797393785494</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1797393785494</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="add cny" />
+    <MESSAGE value="upload main" />
+    <MESSAGE value="new Develop" />
+    <option name="LAST_COMMIT_MESSAGE" value="new Develop" />
+  </component>
+</project>
